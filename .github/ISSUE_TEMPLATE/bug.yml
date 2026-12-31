@@ -1,0 +1,58 @@
+name: Bug report
+description: Something in MoonGit doesn't work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue will be public.** Report security problems by email instead: https://moongit.app/security
+  - type: input
+    id: version
+    attributes:
+      label: MoonGit version
+      description: Shown in About.
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: Windows 11, Ubuntu 24.04
+    validations:
+      required: true
+  - type: input
+    id: git
+    attributes:
+      label: Git version
+      description: Shown in About.
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: Include the error message or diagnostic reference, if MoonGit showed one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Optional. Check them for private details first. Don't attach diagnostic exports.
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Private details
+      options:
+        - label: I removed passwords, tokens, repository names, file paths and other private details. I know this is public.
+          required: true

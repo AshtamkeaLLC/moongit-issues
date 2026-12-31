@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest something MoonGit should do
+labels: [feature]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: obstacle
+    attributes:
+      label: What gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: What do you do today?
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Private details
+      options:
+        - label: I removed private details. I know this is public.
+          required: true

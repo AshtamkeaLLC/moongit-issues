@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem (private)
+    url: https://moongit.app/security
+    about: Email us. Do not open a public issue.
+  - name: Purchases, accounts and private questions
+    url: https://moongit.app/support
+    about: Email MoonGit support.
+  - name: Manual
+    url: https://moongit.app/docs/troubleshooting
+    about: Troubleshoot common problems.
